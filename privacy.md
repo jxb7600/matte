@@ -4,9 +4,9 @@ title: Privacy Policy
 permalink: /privacy
 ---
 
-_Effective November 11, 2026_
+_Effective December 1, 2026_
 
-Matte is designed so your photos never leave your device. This policy applies to Matte on iPhone, iPad, and Mac.
+Matte is designed so your photos never leave your device. Matte is published by JKBDev, LLC ("we" or "us"). This policy applies to Matte on iPhone, iPad, and Mac.
 
 ## What we collect
 
